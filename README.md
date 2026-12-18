@@ -7,6 +7,8 @@ An online edition with opt-in data collection is planned. This release works ent
 
 Compare brand activity across channels, turn observations into a budget proposal, and check how campaigns perform against their targets. Use the same workflow across industries. Each project supports one primary brand and up to 19 peers.
 
+![Brand overview with fictional data comparing five brands and showing the channel mix for Brand A](overview.en.png)
+
 ## Start in three steps
 
 1. Download the repository ZIP, extract it, and open `BrandResearch.en.html` or `BrandResearch.zh-CN.html` in a browser that permits local JavaScript. GitHub's source view displays the code. No installation, server or API key is required.
